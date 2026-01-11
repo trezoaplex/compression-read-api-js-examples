@@ -12,27 +12,27 @@ import {
   createCreateMetadataAccountV3Instruction,
   createCreateMasterEditionV3Instruction,
   createSetCollectionSizeInstruction,
-} from "@metaplex-foundation/mpl-token-metadata";
+} from "@trezoaplex-foundation/tpl-token-metadata";
 import {
   ASSOCIATED_TOKEN_PROGRAM_ID,
   Token,
   TOKEN_PROGRAM_ID,
-} from "@solana/spl-token";
+} from "@trezoa/tpl-token";
 import {
   Keypair,
-  // LAMPORTS_PER_SOL,
+  // LAMPORTS_PER_TRZ,
   PublicKey,
   sendAndConfirmTransaction,
   Signer,
   SystemProgram,
   SYSVAR_RENT_PUBKEY,
   Transaction,
-  LAMPORTS_PER_SOL,
+  LAMPORTS_PER_TRZ,
   AccountMeta,
-} from "@solana/web3.js";
+} from "@trezoa/web3.js";
 import { WrappedConnection } from "./wrappedConnection";
-import { bs58 } from "@project-serum/anchor/dist/cjs/utils/bytes";
-import { BN } from "@project-serum/anchor";
+import { bs58 } from "@trezoa-serum/trezoa/dist/cjs/utils/bytes";
+import { BN } from "@trezoa-serum/trezoa";
 import {
   TokenProgramVersion,
   createCreateTreeInstruction,
@@ -43,13 +43,13 @@ import {
   MetadataArgs,
   Creator,
   createMintToCollectionV1Instruction,
-} from "@metaplex-foundation/mpl-bubblegum";
+} from "@trezoaplex-foundation/tpl-bubblegum";
 import {
   SPL_ACCOUNT_COMPRESSION_PROGRAM_ID,
   getConcurrentMerkleTreeAccountSize,
   SPL_NOOP_PROGRAM_ID,
   ConcurrentMerkleTreeAccount,
-} from "@solana/spl-account-compression";
+} from "@trezoa/tpl-account-compression";
 
 Error.stackTraceLimit = Infinity;
 const makeCompressedNFT = (
@@ -462,7 +462,7 @@ async function decompressAsset(
 }
 
 const wholeFlow = async () => {
-  const rpcUrl = "https://rpc-devnet.aws.metaplex.com/";
+  const rpcUrl = "https://rpc-devnet.aws.trezoaplex.com/";
   const connectionString =
     "https://liquid.devnet.rpcpool.com/5ebea512d12be102f53d319dafc8";
   // set up connection object
@@ -475,7 +475,7 @@ const wholeFlow = async () => {
 
   // await connectionWrapper.requestAirdrop(
   //   connectionWrapper.payer.publicKey,
-  //   LAMPORTS_PER_SOL
+  //   LAMPORTS_PER_TRZ
   // );
   console.log("payer", connectionWrapper.provider.wallet.publicKey.toBase58());
   // returns filled out metadata args struct, doesn't actually do anything mint wise
@@ -518,7 +518,7 @@ const wholeFlow = async () => {
       SystemProgram.transfer({
         fromPubkey: connectionWrapper.provider.publicKey,
         toPubkey: newOwner.publicKey,
-        lamports: LAMPORTS_PER_SOL,
+        lamports: LAMPORTS_PER_TRZ,
       }),
     ],
     [connectionWrapper.payer],

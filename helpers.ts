@@ -1,13 +1,13 @@
-import { PROGRAM_ID, TreeConfig } from "@metaplex-foundation/mpl-bubblegum";
+import { PROGRAM_ID, TreeConfig } from "@trezoaplex-foundation/tpl-bubblegum";
 import {
   Connection,
   PublicKey,
   Signer,
   Transaction,
   TransactionInstruction,
-} from "@solana/web3.js";
-import { BN, Provider } from "@project-serum/anchor";
-import { PROGRAM_ID as TOKEN_METADATA_PROGRAM_ID } from "@metaplex-foundation/mpl-token-metadata";
+} from "@trezoa/web3.js";
+import { BN, Provider } from "@trezoa-serum/trezoa";
+import { PROGRAM_ID as TOKEN_METADATA_PROGRAM_ID } from "@trezoaplex-foundation/tpl-token-metadata";
 
 export async function getBubblegumAuthorityPDA(merkleRollPubKey: PublicKey) {
   const [bubblegumAuthorityPDAKey] = await PublicKey.findProgramAddress(

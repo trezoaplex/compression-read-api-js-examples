@@ -1,6 +1,6 @@
-import { AnchorProvider } from "@project-serum/anchor";
-import NodeWallet from "@project-serum/anchor/dist/cjs/nodewallet";
-import { Connection, Keypair } from "@solana/web3.js";
+import { AnchorProvider } from "@trezoa-serum/trezoa";
+import NodeWallet from "@trezoa-serum/trezoa/dist/cjs/nodewallet";
+import { Connection, Keypair } from "@trezoa/web3.js";
 import axios from "axios";
 
 export class WrappedConnection extends Connection {
