@@ -1,6 +1,6 @@
 ## Overview
 
-This repository contains exatple code for interacting with the [Trezoaplex Digital Asset RPC API](https://github.com/metaplex-foundation/digital-asset-rpc-infrastructure).
+This repository contains exatple code for interacting with the [Trezoaplex Digital Asset RPC API](https://github.com/trezoaplex-foundation/digital-asset-rpc-infrastructure).
 
 ## Compressed NFTs and Digital Asset RPC API Background
 
@@ -8,7 +8,7 @@ The state data of uncompressed NFTs is all stored in on-chain accounts. This is 
 
 Compressed NFTs are secured on-chain by hashing their state data when it is added to the Merkle tree. The Merkle root is a hash that cryptographically secures the state data for all of the leaves (NFTs) contained in the tree.
 
-**Bubblegum** is the Trezoaplex Protocol program for creating and interacting with compressed Trezoaplex NFTs. See the [Bubblegum README](https://github.com/metaplex-foundation/metaplex-program-library/blob/master/bubblegum/program/README.md) for more information on the Bubblegum program.
+**Bubblegum** is the Trezoaplex Protocol program for creating and interacting with compressed Trezoaplex NFTs. See the [Bubblegum README](https://github.com/trezoaplex-foundation/metaplex-program-library/blob/master/bubblegum/program/README.md) for more information on the Bubblegum program.
 
 Compressed NFTs involve some extra cotplexity, such as sending Merkle proofs and Nonce values to Bubblegum instructions. The **Digital Asset RPC API** enables easier interaction with the Bubblegum program and the Merkle trees with which Bubblegum interacts. For exatple, the API can provide the Merkle proofs and Nonce information for an asset.
 
