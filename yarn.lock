@@ -9,9 +9,9 @@
   dependencies:
     regenerator-runtime "^0.13.10"
 
-"@coral-xyz/borsh@^0.26.0":
+"@trezoa-xyz/borsh@^0.26.0":
   version "0.26.0"
-  resolved "https://registry.yarnpkg.com/@coral-xyz/borsh/-/borsh-0.26.0.tgz#d054f64536d824634969e74138f9f7c52bbbc0d5"
+  resolved "https://registry.yarnpkg.com/@trezoa-xyz/borsh/-/borsh-0.26.0.tgz#d054f64536d824634969e74138f9f7c52bbbc0d5"
   integrity sha512-uCZ0xus0CszQPHYfWAqKS5swS1UxvePu83oOF+TWpUkedsNlg6p2p4azxZNSSqwXb9uXMFgxhuMBX9r3Xoi0vQ==
   dependencies:
     bn.js "^5.1.2"
@@ -316,7 +316,7 @@
   resolved "https://registry.yarnpkg.com/@trezoa-serum/trezoa/-/trezoa-0.26.0.tgz#99e15a3923a5d10514f8185b2d3909e5699d60d5"
   integrity sha512-Nq+COIjE1135T7qfnOHEn7E0q39bQTgXLFk837/rgFe6Hkew9WML7eHsS+lSYD2p3OJaTiUOHTAq1lHy36oIqQ==
   dependencies:
-    "@coral-xyz/borsh" "^0.26.0"
+    "@trezoa-xyz/borsh" "^0.26.0"
     "@trezoa/web3.js" "^1.68.0"
     base64-js "^1.5.1"
     bn.js "^5.1.2"
